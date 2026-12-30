@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KingOfCool | Official Website</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+body {
+background: #020817;
+color: white;
+font-family: Arial, sans-serif;
+}
+
+header {
+background: #050d20;
+padding: 15px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 15px;
+border-bottom: 2px solid #00cfff;
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+.brand {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.logo {
+width: 48px;
+height: 48px;
+border: 2px solid #00d9ff;
+border-radius: 50%;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+box-shadow: 0 0 15px #008cff;
+}
+
+.logo span {
+font-size: 11px;
+color: #ffd700;
+}
+
+.logo strong {
+color: #00d9ff;
+font-size: 19px;
+}
+
+.brand h2 {
+font-size: 21px;
+}
+
+.brand h2 span {
+color: #00d9ff;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-size: 13px;
+}
+
+nav a:hover {
+color: #00d9ff;
+}
+
+.hero {
+min-height: 530px;
+padding: 75px 20px;
+text-align: center;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background: radial-gradient(ellipse at center, #102c60 0%, #050d20 55%, #020817 100%);
+}
+
+.hero-logo {
+width: 155px;
+height: 155px;
+border: 4px solid #00d9ff;
+border-radius: 50%;
+box-shadow: 0 0 25px #008cff, inset 0 0 25px #004cff;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin-bottom: 30px;
+animation: glow 2s infinite alternate;
+}
+
+.hero-logo .crown {
+font-size: 42px;
+}
+
+.hero-logo strong {
+font-size: 48px;
+color: #00d9ff;
+}
+
+.hero-logo small {
+font-size: 13px;
+}
+
+.hero h3 {
+color: #00d9ff;
+letter-spacing: 4px;
+margin-bottom: 18px;
+}
+
+.hero h1 {
+font-size: 42px;
+margin-bottom: 15px;
+}
+
+.hero h1 span {
+color: #00d9ff;
+}
+
+.hero p {
+color: #b9c7db;
+line-height: 1.8;
+}
+
+.btn {
+display: inline-block;
+margin-top: 25px;
+padding: 14px 27px;
+background: #00d9ff;
+color: #020817;
+text-decoration: none;
+border-radius: 30px;
+font-weight: bold;
+box-shadow: 0 0 15px #008cff;
+}
+
+section {
+padding: 65px 20px;
+text-align: center;
+}
+
+section h2 {
+color: #00d9ff;
+font-size: 28px;
+margin-bottom: 25px;
+}
+
+.card {
+background: #09162d;
+border: 1px solid #007bbd;
+border-radius: 15px;
+padding: 25px;
+margin: 15px auto;
+max-width: 500px;
+box-shadow: 0 0 10px #00345b;
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 0 20px #008cff;
+}
+
+.card h3 {
+color: white;
+margin-bottom: 12px;
+}
+
+.card p {
+color: #b9c7db;
+line-height: 1.7;
+}
+
+.project-icon {
+font-size: 35px;
+margin-bottom: 12px;
+}
+
+.contact a {
+color: #00d9ff;
+text-decoration: none;
+}
+
+.contact p {
+margin: 12px 0;
+overflow-wrap: anywhere;
+}
+
+footer {
+background: #050d20;
+border-top: 2px solid #007bbd;
+text-align: center;
+padding: 25px 15px;
+color: #9aabc3;
+line-height: 1.8;
+}
+
+footer span {
+color: #00d9ff;
+}
+
+@keyframes glow {
+from {
+box-shadow: 0 0 10px #008cff;
+}
+to {
+box-shadow: 0 0 35px #00d9ff;
+}
+}
+
+@media(max-width:480px) {
+.hero h1 {
+font-size: 34px;
+}
+header {
+justify-content: center;
+}
+nav {
+justify-content: center;
+}
+.hero {
+min-height: 480px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="brand">
+<div class="logo">
+<span>👑</span>
+<strong>KC</strong>
+</div>
+<h2>KingOf<span>Cool.</span></h2>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-logo">
+<div class="crown">👑</div>
+<strong>KC</strong>
+<small>KingOfCool</small>
+</div>
+
+<h3>WELCOME TO MY WORLD</h3>
+<h1>I Am <span>KingOfCool</span></h1>
+
+<p>
+Technology Enthusiast | Future Developer<br>
+Exploring Technology and Digital Innovation.
+</p>
+
+<a href="#about" class="btn">Explore My World →</a>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+
+<div class="card">
+<h3>Who Is KingOfCool?</h3>
+<p>
+Welcome to my personal digital space.
+I am passionate about technology, computers,
+programming and innovation.
+This is where my technology journey begins.
+</p>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+
+<div class="card">
+<div class="project-icon">💻</div>
+<h3>Web Development</h3>
+<p>Learning to build modern websites.</p>
+</div>
+
+<div class="card">
+<div class="project-icon">🚀</div>
+<h3>Digital Technology</h3>
+<p>Exploring the future of technology.</p>
+</div>
+
+<div class="card">
+<div class="project-icon">🤖</div>
+<h3>Innovation</h3>
+<p>Discovering creative digital solutions.</p>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Me</h2>
+
+<div class="card">
+<h3>Let's Connect</h3>
+
+<p>📞 Phone:
+<a href="tel:+255678186331">0678186331</a>
+</p>
+
+<p>✉️ Email:
+<a href="mailto:nathanielmahinya16@gmail.com">
+nathanielmahinya16@gmail.com
+</a>
+</p>
+
+<a class="btn" href="mailto:nathanielmahinya16@gmail.com">
+Send Me an Email →
+</a>
+</div>
+</section>
+
+<footer>
+<h3><span>KingOfCool.</span></h3>
+<p>Dream • Code • Innovate</p>
+<p>© 2026 KingOfCool. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
